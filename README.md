@@ -1,3 +1,5 @@
+![Adamzatz — um viajante contempla uma cidadela ao pôr do sol](./capa.webp)
+
 Crio **jogos e ferramentas de RPG para o navegador**. Desenvolvo as interfaces, as APIs e a comunicação em tempo real entre os jogadores.
 
 ## [Leilão da Meia-Noite](https://github.com/Adamzatz/leilao-da-meia-noite-online)
